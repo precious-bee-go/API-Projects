@@ -1,0 +1,21 @@
+{
+  "vendor": {
+    "id": "v1",
+    "name": "Chez Maman Suzanne",
+    "kind": "tourne-dos (eatery)",
+    "phone": "671497096",
+    "opensAt": "06:30",
+    "closesAt": "21:00"
+  },
+  "market": {
+    "id": "m1",
+    "name": "Marché de Mboppi",
+    "quarter": "Mboppi"
+  },
+  "items": [
+    { "id": "1", "type": "Meal", "name": "Ndolè plantain", "priceFcfa": 1500, "available": true, "portion": "SINGLE", "spicy": true, "servedHot": true },
+    { "id": "2", "type": "Meal", "name": "Eru et water-fufu", "priceFcfa": 1200, "available": true, "portion": "SINGLE", "spicy": false, "servedHot": true },
+    { "id": "3", "type": "Meal", "name": "Koki et plantain", "priceFcfa": 800, "available": true, "portion": "SINGLE", "spicy": true, "servedHot": true },
+    { "id": "4", "type": "Meal", "name": "Beignets-haricot-bouillie", "priceFcfa": 500, "available": true, "portion": "SINGLE", "spicy": false, "servedHot": true }
+  ]
+}
