@@ -4,7 +4,7 @@ import { escapeHtml } from '../menu/render-html';
 import { sampleMenu } from './sample-menu';
 
 // Change this to the name of your main exported render function
-const RENDER_NAME = 'renderMenuHtml';
+const RENDER_NAME = 'renderMenuPage';
 
 describe('step 10: render on the server', () => {
   it('escapeHtml turns markup characters into text', () => {
